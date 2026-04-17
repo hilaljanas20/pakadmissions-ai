@@ -1,0 +1,287 @@
+PAKADMISSIONS AI — SAMPLE KNOWLEDGE BASE
+University Admissions, Merit Formulas & Scholarship Data
+Source: Compiled from official university prospectuses and HEC guidelines
+
+==============================================================
+SECTION 1: NUST (National University of Sciences and Technology)
+==============================================================
+
+NUST ENTRY TEST (NET):
+NUST conducts its own entry test called NET (NUST Entry Test).
+NET is held 3 times a year: February, April, and July.
+Test consists of MCQs in Physics, Chemistry/Computer Science, Mathematics, and English.
+Total marks: 200 (Physics: 60, Math: 60, Chemistry/CS: 60, English: 20)
+Candidates must score at least 60% in NET to be eligible for admission.
+
+NUST MERIT FORMULA (Undergraduate):
+NUST Merit Score = (NET Score × 0.75) + (Matric Percentage × 0.10) + (Intermediate Percentage × 0.15)
+Important: NUST gives 75% weightage to NET and only 25% to academic record.
+Matric and Intermediate marks must be from SSC and HSSC respectively (Science group).
+Students with A-Levels must submit equivalence from IBCC.
+
+NUST CS (Computer Science) — SEECS Campus:
+Department: School of Electrical Engineering and Computer Science (SEECS)
+Annual seats: approximately 120 seats for BS Computer Science
+Minimum NET score required (historically): 140–155 out of 200
+Minimum Intermediate marks required: 60%
+No domicile restriction — open to all Pakistani students
+Hostel facility available for outstation students
+Annual tuition fee: approximately PKR 160,000–220,000 per semester
+
+NUST ELECTRICAL ENGINEERING (EE):
+Minimum NET score required (historically): 145–160 out of 200
+Seats: approximately 100 per year
+Heavy focus on Physics and Math in NET
+
+NUST MECHANICAL ENGINEERING:
+Minimum NET score required (historically): 135–150 out of 200
+Seats: approximately 100 per year
+
+NUST SELF-FINANCE SEATS:
+NUST offers self-finance seats at higher fee for students slightly below merit.
+Self-finance fee: approximately PKR 300,000–400,000 per semester.
+Merit criteria same but separate waiting list maintained.
+
+==============================================================
+SECTION 2: FAST-NUCES (Foundation for Advancement of Science and Technology)
+==============================================================
+
+FAST ENTRY TEST (NU Aptitude Test - NUAT):
+FAST conducts NUAT for admissions.
+Test includes: Mathematics, English, IQ/Analytical Reasoning
+Total marks: 100
+Test is held at all FAST campuses: Islamabad, Lahore, Karachi, Peshawar, Chiniot.
+
+FAST MERIT FORMULA:
+FAST Merit = (NUAT Score × 50%) + (Intermediate Marks × 30%) + (Matric Marks × 20%)
+OR
+Students with SAT score above 1400 may be considered directly.
+Students with A-Level results need IBCC equivalence.
+
+FAST CS (Computer Science):
+One of the best CS programs in Pakistan, ranked #1 by HEC in some years.
+Annual seats: 100–150 per campus
+Minimum NUAT score: 50 out of 100 (varies by campus; Islamabad more competitive)
+Islamabad/Lahore campuses are the most competitive.
+Fee: approximately PKR 85,000–110,000 per semester
+
+FAST SCHOLARSHIP CRITERIA:
+Merit-based scholarships for top 10% of admitted students.
+Need-based scholarships require family income below PKR 50,000/month.
+Scholarship covers 25% to 100% of tuition fee.
+
+==============================================================
+SECTION 3: UET (University of Engineering and Technology) Lahore
+==============================================================
+
+UET ENTRY TEST (ECAT):
+UET uses ECAT (Engineering College Admission Test) conducted by UET itself.
+ECAT covers: Physics, Chemistry, Mathematics, English.
+Total marks: 400 (Physics: 100, Chem: 100, Math: 100, English: 100)
+Minimum ECAT score to appear on merit lists: 33% (historically).
+
+UET MERIT FORMULA:
+UET Aggregate = (ECAT Score / 4) × 50% + (FSc Marks / Total FSc Marks × 100) × 40% + (Matric Marks / Total Matric Marks × 100) × 10%
+Example: If ECAT = 260/400, FSc = 900/1100, Matric = 950/1100
+ECAT contribution = (260/4) × 0.50 = 32.5
+FSc contribution = (900/1100 × 100) × 0.40 = 32.7
+Matric contribution = (950/1100 × 100) × 0.10 = 8.6
+Total Aggregate = 73.8%
+
+UET CIVIL ENGINEERING:
+Minimum aggregate (historically): 75–82%
+Seats: 120 per year (including provincial quota)
+Lahore domicile gets priority in quota seats.
+
+UET ELECTRICAL ENGINEERING:
+Minimum aggregate (historically): 78–85%
+One of the most competitive departments at UET.
+
+UET OPEN MERIT vs SELF FINANCE:
+Open merit seats: 75% of total seats
+Self finance seats: 25% of total seats (higher fee ~PKR 200,000/semester)
+Foreign students: separate seats
+
+UET SUBCAMPUSES: Taxila, Faisalabad, Kala Shah Kaku (KSK), Narowal, Rachna.
+Merit at subcampuses is significantly lower than main Lahore campus.
+
+==============================================================
+SECTION 4: GIKI (Ghulam Ishaq Khan Institute)
+==============================================================
+
+GIKI ENTRY TEST:
+GIKI conducts its own entry test.
+Test covers: Mathematics, Physics, English, IQ.
+Duration: 3 hours.
+Minimum score to qualify: 50%.
+
+GIKI MERIT FORMULA:
+GIKI Score = Entry Test × 60% + FSc × 30% + Matric × 10%
+
+GIKI DEPARTMENTS & SEATS:
+Electrical Engineering: 80 seats
+Mechanical Engineering: 80 seats
+Computer Systems Engineering: 60 seats
+Industrial Engineering: 40 seats
+Engineering Sciences: 40 seats
+
+GIKI FEE STRUCTURE:
+Annual fee: approximately PKR 450,000–550,000 (covers tuition + hostel for some plans)
+GIKI is a fully residential campus in Topi, KPK.
+Most students live on campus; hostel is mandatory for many.
+
+GIKI FINANCIAL AID:
+Need-cum-merit scholarships available covering up to 100% of fee.
+Khyber Pakhtunkhwa students get preference in some need-based programs.
+Endowment Fund Scholarships available for deserving students.
+
+==============================================================
+SECTION 5: COMSATS University
+==============================================================
+
+COMSATS ENTRY TEST:
+Uses NTS-GAT or its own entry test depending on campus.
+SAT scores also accepted.
+
+COMSATS MERIT FORMULA:
+Aggregate = Entry Test × 40% + FSc × 50% + Matric × 10%
+Minimum FSc marks: 60% (Science subjects must be passed).
+
+COMSATS CAMPUSES:
+Islamabad (Main Campus), Lahore, Wah, Abbottabad, Sahiwal, Attock, Vehari.
+Islamabad campus is most competitive.
+
+COMSATS CS FEE:
+Approximately PKR 55,000–75,000 per semester (public sector rates).
+Much more affordable than NUST/GIKI.
+
+==============================================================
+SECTION 6: HEC GUIDELINES
+==============================================================
+
+HEC RECOGNITION:
+Only HEC-recognized degrees are valid for government jobs and higher studies.
+Always verify university recognition at hec.gov.pk before admission.
+
+MINIMUM ELIGIBILITY FOR ENGINEERING:
+Minimum 60% marks in FSc (Pre-Engineering) or equivalent.
+Must have studied Physics, Chemistry, and Mathematics at FSc level.
+Matric must also be from Science group with at least 55% marks.
+
+MINIMUM ELIGIBILITY FOR COMPUTER SCIENCE (BS):
+Minimum 45–50% marks in FSc (Pre-Engineering or ICS).
+ICS students must have Computer Science, Physics/Math combination.
+A-Levels: IBCC equivalence required. Minimum 3 A-Level subjects.
+
+MINIMUM ELIGIBILITY FOR MEDICINE (MBBS):
+Minimum 60% marks in FSc Pre-Medical.
+Must pass MDCAT (Medical and Dental College Admission Test).
+MDCAT is conducted by Pakistan Medical Commission (PMC).
+MDCAT score weightage: 50%, FSc: 40%, Matric: 10% (varies by province).
+
+O/A LEVEL EQUIVALENCE:
+Students with O/A Levels must obtain equivalence certificate from IBCC.
+IBCC conversion follows a specific formula for O-Level grades to percentage.
+Apply for IBCC equivalence at least 3–4 months before admission deadlines.
+
+ADMISSION TIMELINE (General):
+February–March: Entry test registration opens for most universities
+April–July: Entry tests conducted (NUST NET, FAST NUAT, ECAT, MDCAT)
+July–August: Merit lists announced
+August–September: Fee submission and enrollment
+October: Classes begin (Fall semester)
+
+HEC DEGREE ATTESTATION:
+After graduation, get degree attested from HEC for jobs abroad.
+Process takes 4–8 weeks. Apply at hec.gov.pk/attestation
+
+==============================================================
+SECTION 7: SCHOLARSHIPS
+==============================================================
+
+--- PEEF (Punjab Educational Endowment Fund) ---
+Provider: Government of Punjab
+Eligibility:
+  - Domicile: Punjab residents only
+  - Income: Family income below PKR 30,000 per month
+  - Academic: Minimum 70% marks in last exam
+  - Must be enrolled in HEC-recognized university
+Amount: PKR 40,000–60,000 per year (varies by level)
+Deadline: Usually October–November each year
+Apply at: peef.org.pk
+Required documents: Income certificate, domicile certificate, marks certificate, admission letter
+
+--- EHSAAS UNDERGRADUATE SCHOLARSHIP ---
+Provider: Government of Pakistan (Federal)
+Eligibility:
+  - Family income below PKR 45,000/month
+  - Minimum 60% marks in FSc/Matric
+  - Must be enrolled in public sector HEC-recognized university
+  - All provinces eligible
+Amount: Full tuition fee + PKR 4,000/month stipend
+Seats: 50,000 scholarships per year (Phase I and II)
+Apply at: ehsaas.nadra.gov.pk or through university portal
+Documents: B-Form/CNIC, income certificate from NADRA, enrollment proof
+
+--- HEC NEED-BASED SCHOLARSHIP ---
+Provider: Higher Education Commission (HEC)
+Eligibility:
+  - Enrolled in HEC-recognized university (public or private)
+  - Family income below PKR 50,000/month
+  - No minimum marks requirement (but academic progress required)
+Amount: Up to PKR 120,000 per year
+Apply through: University financial aid office
+Website: hec.gov.pk/scholarships
+
+--- USEFP FULBRIGHT SCHOLARSHIP (for Graduates) ---
+Provider: United States Educational Foundation in Pakistan (USEFP)
+Eligibility:
+  - Pakistani citizen
+  - Minimum 16 years of education (bachelor's degree)
+  - Minimum CGPA: 3.0 out of 4.0 or 70% marks
+  - 2 years of work experience (for some programs)
+  - GRE/GMAT may be required by US universities
+  - Strong English proficiency (TOEFL iBT 90+ or IELTS 7.0+)
+Amount: Full funding — tuition, living expenses, travel, books
+Duration: 1–2 years (MS programs in USA)
+Deadline: Usually December–January for the following year
+Apply at: usefpakistan.org
+
+--- AKHUWAT SCHOLARSHIP ---
+Provider: Akhuwat Foundation (NGO)
+Eligibility:
+  - Extremely poor families (income below PKR 20,000/month)
+  - Good academic record (60%+)
+  - Open to all provinces
+Amount: Full tuition fee + monthly stipend
+Apply: Through Akhuwat offices or university liaison
+
+--- KPK GOVERNMENT SCHOLARSHIPS ---
+Provider: Government of Khyber Pakhtunkhwa
+Eligibility: KPK domicile holders
+Types: Merit scholarships (top 1–5 per school) and need-based
+Apply through: KPK Higher Education Department
+
+--- SIND GOVERNMENT SCHOLARSHIPS ---
+Provider: Government of Sindh
+Eligibility: Sindh domicile, income-based criteria
+Apply through: Sindh Education Foundation
+
+==============================================================
+SECTION 8: COMMON QUESTIONS
+==============================================================
+
+Q: I got 75% in FSc. Can I get admission in NUST?
+A: For NUST, FSc percentage has only 15% weightage. Your NET score matters most (75% weightage). With 75% FSc and a strong NET score (e.g., 160+/200), you have a good chance for most departments.
+
+Q: I scored 65% in Matric and 68% in FSc. Am I eligible for FAST?
+A: Yes, you are eligible to appear in the NUAT entry test. FAST has no specific minimum for Matric separately, but NUAT performance matters most (50% weightage). Work on improving your NUAT score.
+
+Q: What is the difference between open merit and self-finance seats?
+A: Open merit seats have lower fees (subsidized by government). Self-finance seats have significantly higher fees but may allow students slightly below merit cutoff to get admission. Both lead to the same degree.
+
+Q: Can I get admission without giving an entry test?
+A: Most top engineering and CS universities (NUST, FAST, UET, GIKI) require their own entry tests. However, some universities accept NTS-GAT scores. Check each university's admissions policy.
+
+Q: I have A-Levels. How do I apply?
+A: Get your O/A Level equivalence certificate from IBCC (Inter Board Committee of Chairmen). This converts your grades to percentage. Then apply normally. IBCC process takes 4–8 weeks.

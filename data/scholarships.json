@@ -1,0 +1,136 @@
+[
+  {
+    "scholarship": "PEEF Scholarship",
+    "full_name": "Punjab Educational Endowment Fund",
+    "provider": "Government of Punjab",
+    "target": "Undergraduate students domiciled in Punjab",
+    "eligibility": {
+      "domicile": "Punjab",
+      "max_family_income_pkr_monthly": 30000,
+      "min_academic_marks_percent": 70,
+      "enrollment_requirement": "Must be enrolled in HEC-recognized university in Punjab",
+      "other": "Cannot hold any other government scholarship simultaneously"
+    },
+    "amount": "PKR 40,000 to 60,000 per year",
+    "how_to_apply": "Online at peef.org.pk or through university financial aid office",
+    "deadline": "October to November annually",
+    "required_documents": ["Domicile certificate", "Income certificate from union council", "Marks certificates (Matric + FSc)", "University admission letter", "Bank account details"]
+  },
+  {
+    "scholarship": "Ehsaas Undergraduate Scholarship",
+    "full_name": "Ehsaas Undergraduate Scholarship Program",
+    "provider": "Federal Government of Pakistan",
+    "target": "Deserving undergraduate students from low-income families across Pakistan",
+    "eligibility": {
+      "domicile": "All provinces of Pakistan",
+      "max_family_income_pkr_monthly": 45000,
+      "min_academic_marks_percent": 60,
+      "enrollment_requirement": "Must be enrolled in public sector HEC-recognized university",
+      "other": "Priority given to students from underprivileged districts"
+    },
+    "amount": "Full tuition fee covered + PKR 4,000 per month stipend",
+    "how_to_apply": "Through ehsaas.nadra.gov.pk or university focal person",
+    "deadline": "Announced each academic year; typically September-October",
+    "required_documents": ["CNIC/B-Form", "NADRA income certificate", "University enrollment proof", "Marks certificates"]
+  },
+  {
+    "scholarship": "HEC Need-Based Scholarship",
+    "full_name": "HEC Need-Based Scholarships",
+    "provider": "Higher Education Commission (HEC) Pakistan",
+    "target": "Financially deserving students at undergraduate and postgraduate level",
+    "eligibility": {
+      "domicile": "All provinces",
+      "max_family_income_pkr_monthly": 50000,
+      "min_academic_marks_percent": null,
+      "enrollment_requirement": "Enrolled in HEC-recognized public or private university",
+      "other": "Academic progress of at least 2.5 CGPA required to maintain scholarship"
+    },
+    "amount": "Up to PKR 120,000 per year",
+    "how_to_apply": "Through university financial aid office; HEC distributes funds to universities",
+    "website": "hec.gov.pk/scholarships",
+    "required_documents": ["Admission proof", "Income certificate", "CNIC copies", "Academic transcripts"]
+  },
+  {
+    "scholarship": "USEFP Fulbright Scholarship",
+    "full_name": "Fulbright Student Program — Pakistan",
+    "provider": "United States Educational Foundation in Pakistan (USEFP)",
+    "target": "Pakistani graduates seeking MS or PhD in USA",
+    "eligibility": {
+      "domicile": "Pakistani citizen",
+      "education": "Minimum 16 years (bachelor degree completed)",
+      "min_cgpa": "3.0 out of 4.0 OR 70% marks in bachelor",
+      "work_experience": "2 years preferred (not always mandatory)",
+      "english_requirement": "TOEFL iBT 90+ or IELTS 7.0+",
+      "other": "Strong leadership, community service record preferred"
+    },
+    "amount": "Full funding: tuition, living allowance, travel, books, health insurance",
+    "duration": "1 to 2 years for MS programs",
+    "how_to_apply": "Online application at usefpakistan.org",
+    "deadline": "December to January for the following year intake",
+    "tips": ["Start preparing TOEFL/IELTS at least 6 months before deadline", "Choose Statement of Purpose carefully — it is very important", "Apply to universities in USA yourself; Fulbright helps with funding only"]
+  },
+  {
+    "scholarship": "Akhuwat Foundation Scholarship",
+    "full_name": "Akhuwat Education Services",
+    "provider": "Akhuwat Foundation (Non-Governmental Organization)",
+    "target": "Extremely poor but academically capable students",
+    "eligibility": {
+      "domicile": "All Pakistan",
+      "max_family_income_pkr_monthly": 20000,
+      "min_academic_marks_percent": 60,
+      "other": "Home visit conducted to verify financial need"
+    },
+    "amount": "Full tuition fee + monthly stipend",
+    "how_to_apply": "Through Akhuwat offices or university liaison committee",
+    "website": "akhuwat.org.pk"
+  },
+  {
+    "scholarship": "Prime Minister's Laptop Scheme",
+    "full_name": "Prime Minister's Laptop Scheme for Students",
+    "provider": "Government of Pakistan / HEC",
+    "target": "Top-performing undergraduate and postgraduate students",
+    "eligibility": {
+      "domicile": "All Pakistan",
+      "min_cgpa": "3.0 out of 4.0 for 4-year program OR top 5% of class",
+      "enrollment_requirement": "Currently enrolled in HEC-recognized university",
+      "other": "Priority given to students from underdeveloped areas"
+    },
+    "benefit": "Free laptop (not cash scholarship)",
+    "how_to_apply": "Through university IT department when scheme is active"
+  },
+  {
+    "scholarship": "NUST Financial Assistance Program",
+    "full_name": "NUST Student Financial Assistance",
+    "provider": "NUST University",
+    "target": "Enrolled NUST students with financial need",
+    "eligibility": {
+      "enrollment": "Must be admitted student at NUST",
+      "max_family_income_pkr_monthly": 60000,
+      "min_cgpa": "2.5 ongoing CGPA to maintain",
+      "other": "Applied after admission to NUST"
+    },
+    "amount": "25% to 100% of tuition fee waiver",
+    "how_to_apply": "Apply through NUST Student Financial Assistance Office after receiving admission offer"
+  },
+  {
+    "scholarship": "FAST Scholarship Program",
+    "full_name": "FAST-NUCES Merit and Need Based Scholarships",
+    "provider": "Foundation for Advancement of Science and Technology (FAST-NUCES)",
+    "target": "Enrolled FAST students",
+    "types": [
+      {
+        "name": "Merit Scholarship",
+        "criteria": "Top 10% of admitted batch get 25%–50% fee waiver"
+      },
+      {
+        "name": "Need Based Scholarship",
+        "criteria": "Family income below PKR 50,000/month — 50% to 100% fee waiver"
+      },
+      {
+        "name": "Sports Scholarship",
+        "criteria": "National-level sports representation — fee waiver"
+      }
+    ],
+    "how_to_apply": "Apply through FAST financial assistance office after admission"
+  }
+]

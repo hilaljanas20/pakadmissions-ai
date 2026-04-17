@@ -1,0 +1,181 @@
+HEC GUIDELINES FOR UNIVERSITY ADMISSIONS IN PAKISTAN
+Higher Education Commission (HEC) — Official Policy Summary
+Last Updated: 2024
+
+================================================================
+CHAPTER 1: MINIMUM ELIGIBILITY CRITERIA
+================================================================
+
+1.1 GENERAL RULE:
+All undergraduate programs require completion of 12 years of schooling (Matric + Intermediate or equivalent).
+Minimum age is generally 17 years at the time of admission.
+
+1.2 ENGINEERING (BE / BS Engineering):
+- FSc Pre-Engineering with at least 60% marks
+- Mathematics, Physics, and Chemistry must be studied at FSc level
+- Matric with Science group is required
+- Students must pass the university's designated entry test (ECAT, NET, NUAT, or equivalent)
+- GAT General (NTS) may also be accepted by some universities
+
+1.3 COMPUTER SCIENCE (BS CS / BS SE / BS IT):
+- FSc (Pre-Engineering) or ICS (Intermediate in Computer Science) with at least 45% marks
+- ICS must include at least Mathematics and Physics or Computer Science
+- Entry test required by most top universities
+- HEC requires minimum 45% marks at intermediate level for CS programs
+
+1.4 MEDICINE (MBBS / BDS):
+- FSc Pre-Medical with at least 60% marks
+- Physics, Chemistry, Biology required at FSc level
+- MDCAT (Medical and Dental College Admission Test) by PMC is mandatory
+- MDCAT cutoff score varies by province; generally 55% to 65%
+- Merit formula: MDCAT 50% + FSc 40% + Matric 10% (may vary by university)
+
+1.5 BUSINESS ADMINISTRATION (BBA / BS Commerce):
+- Minimum 45% marks in Intermediate (any group)
+- SAT I or university entry test accepted
+- Math score emphasized in merit calculation
+
+1.6 SOCIAL SCIENCES & HUMANITIES:
+- Minimum 45% marks in Intermediate (any relevant group)
+- No engineering/science background required
+- University-specific criteria apply
+
+================================================================
+CHAPTER 2: EQUIVALENCE POLICIES
+================================================================
+
+2.1 O-LEVEL / A-LEVEL STUDENTS:
+- Must obtain equivalence from IBCC (Inter Board Committee of Chairmen)
+- IBCC converts grades to Pakistani percentage system
+- Grade-to-percentage conversion table used (e.g., A* = high percentage, B = lower)
+- IBCC process: Apply at ibcc.edu.pk with original transcripts, school certificates
+- Processing time: 4 to 8 weeks — apply early!
+- Fee: Nominal government fee
+
+2.2 FOREIGN QUALIFICATIONS:
+- Students with foreign secondary/higher secondary must get HEC equivalence
+- Applies to students with American High School Diploma, British A-Levels from abroad, IB Diploma, etc.
+- Contact HEC equivalence section at hec.gov.pk
+
+2.3 MARKS CALCULATION FOR EQUIVALENCE:
+- O-Level: Best 5 subjects considered for Matric equivalence
+- A-Level: Best 3 subjects considered for FSc equivalence
+- Some universities require specific A-Level subjects (e.g., Physics and Math for engineering)
+
+================================================================
+CHAPTER 3: DOMICILE AND QUOTA SYSTEM
+================================================================
+
+3.1 PUBLIC UNIVERSITY SEAT ALLOCATION:
+Pakistani public universities typically allocate seats as follows:
+- Open Merit: 75% to 80% of seats — no domicile restriction
+- Provincial/Local Quota: 10% to 15% — preference for provincial domicile holders
+- Special Quota: 5% — for minorities, persons with disabilities, overseas Pakistanis
+- Sports/Arts Quota: 2% to 5%
+
+3.2 DOMICILE CERTIFICATE:
+- Issued by local District Administration
+- Required for provincial quota seats
+- Obtain from Union Council or Tehsil office
+
+3.3 OPEN MERIT SEATS:
+- Any Pakistani student can apply for open merit seats regardless of province
+- NUST, GIKI, PIEAS offer mostly merit-based admissions with minimal quota
+
+================================================================
+CHAPTER 4: MERIT CALCULATION PRINCIPLES
+================================================================
+
+4.1 STANDARD MERIT FORMULA:
+Most HEC-recognized universities follow a formula combining:
+- Entry test score (40% to 75% weightage typically)
+- Intermediate/FSc marks (15% to 40% weightage typically)
+- Matric marks (10% to 20% weightage typically)
+
+4.2 NORMALIZATION:
+When multiple boards are involved (e.g., students from KPK, Punjab, Sindh boards), HEC recommends normalization of marks to ensure fair comparison.
+Not all universities apply normalization — check individual university policy.
+
+4.3 EXAMPLE MERIT CALCULATION (Generic):
+Formula: Aggregate = (Entry Test / Max Entry Test) × 50 + (FSc / Max FSc) × 40 + (Matric / Max Matric) × 10
+If Entry Test = 180/200, FSc = 950/1100, Matric = 900/1100:
+- Entry Test Component = (180/200) × 50 = 45.0
+- FSc Component = (950/1100) × 40 = 34.5
+- Matric Component = (900/1100) × 10 = 8.2
+- Total Aggregate = 87.7%
+
+================================================================
+CHAPTER 5: PROHIBITED PRACTICES
+================================================================
+
+5.1 HEC PROHIBITS:
+- Selling or auctioning seats
+- Admitting students below minimum eligibility criteria
+- Granting degrees without minimum credit hours
+- Distance learning programs in professional fields (Medicine, Engineering, Law) without proper accreditation
+
+5.2 DEGREE FRAUD:
+- Fake degrees are a criminal offense under Pakistani law
+- HEC has a verification system — degrees can be checked at hec.gov.pk/verification
+- Employers and embassies frequently verify through HEC
+
+================================================================
+CHAPTER 6: HIGHER STUDIES AND GRADUATE ADMISSIONS
+================================================================
+
+6.1 MS/MPhil ELIGIBILITY:
+- Minimum 16 years of education (bachelor degree: 4 years)
+- Minimum CGPA 2.5 out of 4.0 or 50% marks in bachelor
+- GAT General (NTS) score required by HEC for public universities
+- Minimum GAT score: 50 out of 100
+
+6.2 PhD ELIGIBILITY:
+- Minimum 18 years of education (MS/MPhil or equivalent)
+- Minimum CGPA 3.0 in MS
+- GRE Subject test may be required by some departments
+- GAT Subject test (NTS) required for PhD in Pakistan
+
+6.3 HEC SCHOLARSHIPS FOR HIGHER STUDIES:
+- Indigenous 5000 PhD Fellowship: For PhD in Pakistan
+- Overseas Scholarship: For PhD abroad (DAAD, British Council, etc.)
+- HRDI scholarship for MS and PhD in Pakistan
+- Apply at hec.gov.pk/scholarships
+
+================================================================
+CHAPTER 7: RECOGNITION AND VERIFICATION
+================================================================
+
+7.1 CHECKING UNIVERSITY RECOGNITION:
+- Verify at: hec.gov.pk/university
+- Only HEC-recognized universities issue valid degrees for Pakistani government jobs
+- Always verify before admission to avoid degree invalidity
+
+7.2 DEGREE ATTESTATION:
+- Required for jobs abroad, foreign education, immigration
+- Apply at HEC Regional Offices or online
+- Documents: Original degree, transcript, CNIC, fee challan
+- Processing time: 4 to 8 weeks standard; 24-hour emergency attestation available at higher fee
+
+7.3 FOREIGN UNIVERSITIES:
+- Pakistan does not automatically recognize all foreign degrees
+- HEC evaluates foreign degrees for equivalence
+- Process: Submit degree + transcripts to HEC equivalence cell
+
+================================================================
+CHAPTER 8: STUDENT RIGHTS
+================================================================
+
+8.1 GRIEVANCE MECHANISM:
+- Students can file complaints against universities at HEC
+- HEC Complaint: hec.gov.pk/complaints
+- Issues: Overcharging fees, unfair merit, sexual harassment, degree delay
+
+8.2 FEE PROTECTION:
+- HEC regulates maximum fee increase per year for public universities (typically 5%)
+- Private universities have more flexibility but must justify increases
+- Refund policy: Universities must refund proportional fee if student withdraws within first month
+
+8.3 ANTI-RAGGING POLICY:
+- HEC mandates zero tolerance for ragging
+- Students can report at Anti-Harassment Committees in each university
+- First-time offense: Warning. Repeat: Expulsion.
